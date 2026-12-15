@@ -1,4 +1,4 @@
-*This project has been created as part of the 42 curriculum by: gtretiak (GitHub: gtretiak), clumertz (GitHub: ...), adpinhei- (GitHub: ...), leoaguia (GitHub: larocquel), and mafonso- (GitHub: ...)*
+*This project has been created as part of the 42 curriculum by: gtretiak (GitHub: gtretiak), clumertz (GitHub: CLMartello), adpinhei- (GitHub: AdnilsonPinheiro), leoaguia (GitHub: larocquel), and mafonso (GitHub: Mario2211-debug)*
 
 # TS_Transcendence
 A full-stack, multi-user web application built from scratch with a modular architecture, containerized with Docker, and designed with real-time capabilities, and secure authentication.
@@ -94,32 +94,32 @@ trading, language learning, pet adoption, travel planning, crowdfunding
 ### Option A: Tour booking platform
 
 #### Web
-Major: Frameworks for frontend and backend (2): M3 frontend, M1 backend
-Minor: ORM (1): M1
-Major: Real-time features with WebSockets (2): M2
-Minor: Notification system (1): M2
-Minor: Custom design system, 10+ components (1): M3
-Minor: Advanced search with filters, sorting and pagination (1): M2
-Minor: Progressive Web App (1): M3
-Minor: File upload for tour photos (1): M5
+- Major: Frameworks for frontend and backend (2): M3 frontend, M1 backend
+- Minor: ORM (1): M1
+- Major: Real-time features with WebSockets (2): M2
+- Minor: Notification system (1): M2
+- Minor: Custom design system, 10+ components (1): M3
+- Minor: Advanced search with filters, sorting and pagination (1): M2
+- Minor: Progressive Web App (1): M3
+- Minor: File upload for tour photos (1): M5
 
 #### Accessibility and Internationalization
-Minor: Multiple languages, 3+ (1): M3
+- Minor: Multiple languages, 3+ (1): M3
 
 #### User Management
-Major: Organization system (2): M1 (tour operators are organizations)
-Minor: 2FA (1): M4
+- Major: Organization system (2): M1 (tour operators are organizations)
+- Minor: 2FA (1): M4
 
 #### Artificial Intelligence
-Major: Recommendation system using machine learning (2): M4
-Minor: Sentiment analysis for user-generated content (1): M4
+- Major: Recommendation system using machine learning (2): M4
+- Minor: Sentiment analysis for user-generated content (1): M4
 
 #### Cybersecurity
-Major: WAF/ModSecurity + HashiCorp Vault (2): M4
+- Major: WAF/ModSecurity + HashiCorp Vault (2): M4
 
 #### Devops
-Major: Prometheus + Grafana (2): M5
-Minor: Health check, status page, backups (1): M5
+- Major: Prometheus + Grafana (2): M5
+- Minor: Health check, status page, backups (1): M5
 
 ##### Features to add:
 - tours with slots and itineraries (M1 backend, M3 UI)
@@ -138,32 +138,32 @@ Minor: Health check, status page, backups (1): M5
 ### Option B: Marketplace
 
 #### Web
-Major: Frameworks for frontend and backend (2): M3 frontend, M1 backend
-Minor: ORM (1): M1
-Major: Real-time features with WebSockets (2): M2
-Minor: Notification system (1): M2
-Minor: Custom design system, 10+ components (1): M3
-Minor: Advanced search functionality with filters, sorting, and pagination (1): M1
-Minor: File upload for listing photos (1): M5
-Minor: Progressive Web App (1): M3
+- Major: Frameworks for frontend and backend (2): M3 frontend, M1 backend
+- Minor: ORM (1): M1
+- Major: Real-time features with WebSockets (2): M2
+- Minor: Notification system (1): M2
+- Minor: Custom design system, 10+ components (1): M3
+- Minor: Advanced search functionality with filters, sorting, and pagination (1): M1
+- Minor: File upload for listing photos (1): M5
+- Minor: Progressive Web App (1): M3
 
 #### Accessibility and Internationalization
-Minor: Multiple languages, 3+ (1): M3
+- Minor: Multiple languages, 3+ (1): M3
 
 #### User Management
-Major: Advanced permissions system (2): M1
-Minor: 2FA (1): M4
+- Major: Advanced permissions system (2): M1
+- Minor: 2FA (1): M4
 
 #### Artificial Intelligence
-Major: Recommendation system using machine learning (2): M4
-Minor: Content moderation AI for listings and messages (1): M4
+- Major: Recommendation system using machine learning (2): M4
+- Minor: Content moderation AI for listings and messages (1): M4
 
 #### Cybersecurity
-Major: WAF/ModSecurity + HashiCorp Vault (2): M4
+- Major: WAF/ModSecurity + HashiCorp Vault (2): M4
 
 #### Devops
-Major: Prometheus + Grafana (2): M5
-Minor: Health check, status page, backups (1): M5
+- Major: Prometheus + Grafana (2): M5
+- Minor: Health check, status page, backups (1): M5
 
 ##### Features to add:
 - listings (M1)
@@ -182,32 +182,32 @@ Minor: Health check, status page, backups (1): M5
 ### Option C: Rental platform
 
 #### Web
-Major: Frameworks for frontend and backend (2): M3 frontend, M1 backend
-Minor: ORM (1): M1
-Major: Real-time features with WebSockets (2): M2
-Minor: Notification system (1): M2
-Minor: Custom design system, 10+ components (1): M3
-Minor: Advanced search, e.g. by date, type and price (1): M2
-Minor: File upload and management for vehicle photos and documents (1): M5
-Minor: Progressive Web App (1): M3
+- Major: Frameworks for frontend and backend (2): M3 frontend, M1 backend
+- Minor: ORM (1): M1
+- Major: Real-time features with WebSockets (2): M2
+- Minor: Notification system (1): M2
+- Minor: Custom design system, 10+ components (1): M3
+- Minor: Advanced search, e.g. by date, type and price (1): M2
+- Minor: File upload and management for vehicle photos and documents (1): M5
+- Minor: Progressive Web App (1): M3
 
 #### Accessibility and Internationalization
-Minor: Multiple languages, 3+ (1): M3
+- Minor: Multiple languages, 3+ (1): M3
 
 #### User Management
-Major: Organization system for rental companies and fleets (2): M1
-Minor: 2FA (1): M4
+- Major: Organization system for rental companies and fleets (2): M1
+- Minor: 2FA (1): M4
 
 #### Cybersecurity
-Major: WAF/ModSecurity + HashiCorp Vault (2): M4
+- Major: WAF/ModSecurity + HashiCorp Vault (2): M4
 
 #### Devops
-Major: Prometheus + Grafana (2): M5
-Minor: Health check, status page, backups (1): M5
+- Major: Prometheus + Grafana (2): M5
+- Minor: Health check, status page, backups (1): M5
 
 #### Data and Analytics
-Major: Advanced analytics dashboard with data visualization (2): M5
-Minor: Data export and import functionality (1): M1
+- Major: Advanced analytics dashboard with data visualization (2): M5
+- Minor: Data export and import functionality (1): M1
  
 ##### Features to add:
 - vehicle listings with availability (M1)
@@ -225,32 +225,32 @@ Minor: Data export and import functionality (1): M1
 ### Option D: Logistics and quote platform
 
 #### Web
-Major: Frameworks for frontend and backend (2): M3 frontend, M1 backend
-Minor: ORM (1): M1
-Major: Real-time features with WebSockets (2): M2
-Minor: Notification system (1): M2
-Minor: Custom design system, 10+ components (1): M3
-Minor: Advanced search with filtering requests (1): M2
-Minor: Progressive Web App, so drivers update status from a phone (1): M3
-Minor: File upload and management for proof-of-delivery photos (1): M5
+- Major: Frameworks for frontend and backend (2): M3 frontend, M1 backend
+- Minor: ORM (1): M1
+- Major: Real-time features with WebSockets (2): M2
+- Minor: Notification system (1): M2
+- Minor: Custom design system, 10+ components (1): M3
+- Minor: Advanced search with filtering requests (1): M2
+- Minor: Progressive Web App, so drivers update status from a phone (1): M3
+- Minor: File upload and management for proof-of-delivery photos (1): M5
 
 #### Accessibility and Internationalization
-Minor: Multiple languages, 3+ (1): M3
+- Minor: Multiple languages, 3+ (1): M3
 
 #### User Management
-Major: Advanced permissions system for roles: customer, provider, driver, admin (2): M1
-Minor: 2FA (1): M4
+- Major: Advanced permissions system for roles: customer, provider, driver, admin (2): M1
+- Minor: 2FA (1): M4
 
 #### Cybersecurity
-Major: WAF/ModSecurity + HashiCorp Vault (2): M4
+- Major: WAF/ModSecurity + HashiCorp Vault (2): M4
 
 #### Devops
-Major: Prometheus + Grafana (2): M5
-Minor: Health check, status page, backups (1): M5
+- Major: Prometheus + Grafana (2): M5
+- Minor: Health check, status page, backups (1): M5
 
 #### Data and Analytics
-Major: Advanced analytics dashboard with data visualization (2): M5
-Minor: Data export and import functionality (1): M1
+- Major: Advanced analytics dashboard with data visualization (2): M5
+- Minor: Data export and import functionality (1): M1
 
 ##### Features to add:
 - request with date and time slots (M1)
@@ -269,33 +269,33 @@ Minor: Data export and import functionality (1): M1
 ### Option E: Project/case management
 
 #### Web
-Major: Frameworks for frontend and backend (2): M3 frontend, M1 backend
-Minor: ORM (1): M1
-Major: Real-time features with WebSockets (2): M2
-Minor: Notification system (1): M2
-Minor: Custom design system, 10+ components (1): M3
-Minor: File upload and management for documents (1): M5
+- Major: Frameworks for frontend and backend (2): M3 frontend, M1 backend
+- Minor: ORM (1): M1
+- Major: Real-time features with WebSockets (2): M2
+- Minor: Notification system (1): M2
+- Minor: Custom design system, 10+ components (1): M3
+- Minor: File upload and management for documents (1): M5
 
 #### Accessibility and Internationalization
-Minor: Multiple languages, 3+ (1): M3
+- Minor: Multiple languages, 3+ (1): M3
 
 #### User Management
-Major: Organization system (2): M1
-Major: Advanced permissions system for confidential cases (2): M4
-Minor: 2FA (1): M4
+- Major: Organization system (2): M1
+- Major: Advanced permissions system for confidential cases (2): M4
+- Minor: 2FA (1): M4
 
 #### Artificial Intelligence
-Major: RAG (Retrieval-Augmented Generation) system over a knowledge base (2): M2
+- Major: RAG (Retrieval-Augmented Generation) system over a knowledge base (2): M2
 
 #### Cybersecurity
-Major: WAF/ModSecurity + HashiCorp Vault (2): M4
+- Major: WAF/ModSecurity + HashiCorp Vault (2): M4
 
 #### Devops
-Major: Prometheus + Grafana (2): M5
-Minor: Health check, status page, backups (1): M5
+- Major: Prometheus + Grafana (2): M5
+- Minor: Health check, status page, backups (1): M5
 
 #### Data and Analytics
-Minor: GDPR compliance features for legal and immigration (1):  M2
+- Minor: GDPR compliance features for legal and immigration (1):  M2
  
 ##### Features to add:
 - clients and cases (M1)
@@ -311,48 +311,52 @@ Minor: GDPR compliance features for legal and immigration (1):  M2
 - M5: 4
 
 ## Description
-The section to be done later: presents the project, its goal and a brief overview.
+The section to be done later:
+- presents the project, its goal and a brief overview.
 
 ### Feature list
 The section to be done later:
-◦ Complete list of implemented features.
-◦ Which team member(s) worked on each feature.
-◦ Brief description of each feature’s functionality.
+- Complete list of implemented features.
+- Which team member(s) worked on each feature.
+- Brief description of each feature’s functionality.
 
 ### Usage examples
 The section to be done later
 
 ### Technical Stack
 The section to be done later:
-◦ Frontend technologies and frameworks used.
-◦ Backend technologies and frameworks used.
-◦ Database system and why it was chosen.
-◦ Any other significant technologies or libraries.
-◦ Justification for major technical choices.
+- Frontend technologies and frameworks used.
+- Backend technologies and frameworks used.
+- Database system and why it was chosen.
+- Any other significant technologies or libraries.
+- Justification for major technical choices.
 
 ### Database Schema
 The section to be done later:
-◦ Visual representation or description of the database structure.
-◦ Tables/collections and their relationships.
-◦ Key fields and data types.
+- Visual representation or description of the database structure.
+- Tables/collections and their relationships.
+- Key fields and data types.
 
 ### Modules
 The section to be done later:
-◦ List of all chosen modules (Major and Minor).
-◦ Point calculation (Major = 2pts, Minor = 1pt).
-◦ Justification for each module choice, especially for custom "Modules of choice".
-◦ How each module was implemented.
-◦ Which team member(s) worked on each module.
+- List of all chosen modules (Major and Minor).
+- Point calculation (Major = 2pts, Minor = 1pt).
+- Justification for each module choice, especially for custom "Modules of choice".
+- How each module was implemented.
+- Which team member(s) worked on each module.
 
 ## Instructions
-The section to be done later: contains information about compilation, installation, and/or execution. It should mention all the needed prerequisites (software, tools, versions, configuration like .env setup, etc.), and step-by-step instructions to run the project
+The section to be done later:
+- contains information about compilation, installation, and/or execution.
+- It should mention all the needed prerequisites (software, tools, versions, configuration like .env setup, etc.), and step-by-step instructions to run the project
 
 ## Resources
-The section to be done during development: lists references (documen
-tation, articles, tutorials, etc.)
+The section to be done during development:
+lists references (documentation, articles, tutorials, etc.)
 
 ### AI usage
-The section to be done during development: specifies for which tasks and which parts of the project AI was used
+The section to be done during development:
+- specifies for which tasks and which parts of the project AI was used
 
 
 ## Team information
@@ -376,13 +380,13 @@ The section to be done during development: specifies for which tasks and which p
 
 ### Project Management
 The section to be done later:
-◦ How the team organized the work (task distribution, meetings, etc.).
-◦ Tools used for project management (GitHub Issues, Trello, etc.).
-◦ Communication channels used (Discord, Slack, etc.).
+- How the team organized the work (task distribution, meetings, etc.).
+- Tools used for project management (GitHub Issues, Trello, etc.).
+- Communication channels used (Discord, Slack, etc.).
 
 ### Individual Contributions
 The section to be done later:
-◦ Detailed breakdown of what each team member contributed.
-◦ Specific features, modules, or components implemented by each person.
-◦ Any challenges faced and how they were overcome
+- Detailed breakdown of what each team member contributed.
+- Specific features, modules, or components implemented by each person.
+- Any challenges faced and how they were overcome
 
