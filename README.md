@@ -95,6 +95,8 @@ trading, language learning, pet adoption, travel planning, crowdfunding
 
 #### Web
 - Major: Frameworks for frontend and backend (2): M3 frontend, M1 backend
+- Major: User Interaction with other users - chat, profile and friends systems (2): M3 frontend, M1 backend
+- Major: Public API - GET, POST, PUT, DELETE (2): M3 frontend, M1 backend
 - Minor: ORM (1): M1
 - Major: Real-time features with WebSockets (2): M2
 - Minor: Notification system (1): M2
@@ -129,9 +131,9 @@ trading, language learning, pet adoption, travel planning, crowdfunding
 - payment in test mode (M1, optional)
 
 ##### Total points to be delivered by each team member:
-- M1: 4
+- M1: 6
 - M2: 4
-- M3: 4
+- M3: 6
 - M4: 6
 - M5: 4
   
@@ -139,6 +141,8 @@ trading, language learning, pet adoption, travel planning, crowdfunding
 
 #### Web
 - Major: Frameworks for frontend and backend (2): M3 frontend, M1 backend
+- Major: User Interaction with other users - chat, profile and friends systems (2): M3 frontend, M1 backend
+- Major: Public API - GET, POST, PUT, DELETE (2): M3 frontend, M1 backend
 - Minor: ORM (1): M1
 - Major: Real-time features with WebSockets (2): M2
 - Minor: Notification system (1): M2
@@ -173,9 +177,9 @@ trading, language learning, pet adoption, travel planning, crowdfunding
 - listing and search UI (M3)
 
 ##### Total points to be delivered by each team member:
-- M1: 5
+- M1: 7
 - M2: 3
-- M3: 4
+- M3: 6
 - M4: 6
 - M5: 4
   
@@ -183,6 +187,8 @@ trading, language learning, pet adoption, travel planning, crowdfunding
 
 #### Web
 - Major: Frameworks for frontend and backend (2): M3 frontend, M1 backend
+- Major: User Interaction with other users - chat, profile and friends systems (2): M3 frontend, M1 backend
+- Major: Public API - GET, POST, PUT, DELETE (2): M3 frontend, M1 backend
 - Minor: ORM (1): M1
 - Major: Real-time features with WebSockets (2): M2
 - Minor: Notification system (1): M2
@@ -216,9 +222,9 @@ trading, language learning, pet adoption, travel planning, crowdfunding
 - vehicle photos, reviews (M1)
 
 ##### Total points to be delivered by each team member:
-- M1: 5
+- M1: 7
 - M2: 4
-- M3: 4
+- M3: 6
 - M4: 3
 - M5: 6
   
